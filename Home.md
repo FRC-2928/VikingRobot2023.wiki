@@ -36,9 +36,9 @@ These go in the Drivetrain.
     public void setIntegratedSensors() {
         // Configure the motors
         for (TalonFX fx : new TalonFX[] { m_leftLeader, m_leftFollower, m_rightLeader, m_rightFollower }) {    
-        // Use 1-to-1 coefficient for the encoders.
-        fx.configSelectedFeedbackCoefficient(1);
-        fx.configSelectedFeedbackSensor(FeedbackDevice.IntegratedSensor); 
+          // Use 1-to-1 coefficient for the encoders.
+          fx.configSelectedFeedbackCoefficient(1);
+          fx.configSelectedFeedbackSensor(FeedbackDevice.IntegratedSensor); 
         }
     }
 
@@ -46,13 +46,13 @@ These go in the Drivetrain.
     public void setPigeonSensors() {
         // Configure the motors
         for (TalonFX fx : new TalonFX[] { m_leftLeader, m_rightLeader}) {    
-        // Configure the RemoteSensor0 and set it to the Pigeon pitch source
-        fx.configRemoteFeedbackFilter(m_pigeon.getDeviceID(), 
+          // Configure the RemoteSensor0 and set it to the Pigeon pitch source
+          fx.configRemoteFeedbackFilter(m_pigeon.getDeviceID(), 
                                         RemoteSensorSource.Pigeon_Pitch, 
                                         0);
-        // Convert Yaw to tenths of a degree
-        fx.configSelectedFeedbackCoefficient(3600.0 / DrivetrainConstants.kPigeonUnitsPerRotation);                              
-        fx.configSelectedFeedbackSensor(FeedbackDevice.RemoteSensor0); 
+          // Convert Yaw to tenths of a degree
+          fx.configSelectedFeedbackCoefficient(3600.0 / DrivetrainConstants.kPigeonUnitsPerRotation);                              
+          fx.configSelectedFeedbackSensor(FeedbackDevice.RemoteSensor0); 
         }
     }
 
