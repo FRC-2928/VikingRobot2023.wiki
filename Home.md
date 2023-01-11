@@ -53,7 +53,7 @@ These go in the Drivetrain.
                                         0);
           fx.configSelectedFeedbackSensor(FeedbackDevice.RemoteSensor0);
  
-          // Convert Yaw to tenths of a degree
+          // Convert Pitch to tenths of a degree
           fx.configSelectedFeedbackCoefficient(3600.0 / DrivetrainConstants.kPigeonUnitsPerRotation);                                     
         }
     }
